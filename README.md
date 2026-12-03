@@ -18,5 +18,4 @@ https://shiv3danimated.netlify.app/
 
 
 
-### Visite my LinkedIn profile for amazing websites like this :- 
-https://www.linkedin.com/in/shivendra-kumar-singh-7ba1b8208/
+
